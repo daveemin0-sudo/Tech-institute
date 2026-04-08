@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - TechPro Institute</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login-style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>TechPro Institute</h1>
+        <h2>Empowering Tomorrow's Tech Leaders Today</h2>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="contact.html">Contact</a>
+        <a href="signup.html">Sign Up</a>
+    </nav>
+
+    <!-- Login Section -->
+    <section class="login-container">
+        <div class="login-box">
+            <h1>Welcome Back!</h1>
+            <p class="login-subtitle">Login to access your learning dashboard</p>
+
+            <form class="login-form" action="#" method="POST">
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                </div>
+
+                <!-- Password -->
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                </div>
+
+                <!-- Remember Me & Forgot Password -->
+                <div class="form-group login-options">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="remember">
+                        <span>Remember me</span>
+                    </label>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="form-group">
+                    <button type="submit" class="btn-login">Login</button>
+                </div>
+
+                <!-- Don't have account -->
+                <p class="signup-link">
+                    Don't have an account? <a href="signup.html">Sign up here</a>
+                </p>
+            </form>
+
+            <!-- Social Login (Optional) -->
+            <div class="social-login">
+                <p>Or continue with</p>
+                <div class="social-buttons">
+                    <a href="#" class="social-btn google">
+                        <img src="images/google-icon.png" alt="Google" width="20" height="20">
+                        Google
+                    </a>
+                    <a href="#" class="social-btn facebook">
+                        <img src="images/facebook-icon.png" alt="Facebook" width="20" height="20">
+                        Facebook
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>Contact Email:</strong> info@techproinstitute.edu</p>
+        <p>&copy; 2026 TechPro Institute. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

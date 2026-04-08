@@ -1,0 +1,357 @@
+/* ========================================
+   TechPro Institute - Signup Page Styles
+   ======================================== */
+
+/* Signup Container - Two Column Layout */
+.signup-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+}
+
+/* Signup Box - Main Form Area */
+.signup-box {
+    flex: 2;
+    min-width: 400px;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    border-top: 5px solid #1a73e8;
+}
+
+.signup-box h1 {
+    color: #1a73e8;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.signup-subtitle {
+    text-align: center;
+    color: #666666;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+/* Form Group - Each Field Container */
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    color: #333333;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+/* Input Fields Styling */
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="password"],
+.form-group select {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fafafa;
+}
+
+/* Input Focus State */
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #1a73e8;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(26, 115, 232, 0.2);
+}
+
+/* Input Placeholder Styling */
+.form-group input::placeholder {
+    color: #aaaaaa;
+    font-style: italic;
+}
+
+/* Select Dropdown */
+.form-group select {
+    cursor: pointer;
+    background-color: #ffffff;
+}
+
+.form-group select option {
+    padding: 10px;
+}
+
+/* Radio Button Group */
+.radio-group {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.radio-label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 12px 20px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    background-color: #fafafa;
+    flex: 1;
+    min-width: 100px;
+}
+
+.radio-label:hover {
+    border-color: #1a73e8;
+    background-color: #e8f0fe;
+}
+
+.radio-label input[type="radio"] {
+    margin-right: 10px;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #1a73e8;
+}
+
+.radio-label input[type="radio"]:checked + span {
+    font-weight: bold;
+    color: #1a73e8;
+}
+
+/* Checkbox Group */
+.checkbox-group {
+    margin-top: 20px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    cursor: pointer;
+    font-size: 14px;
+    color: #555555;
+}
+
+.checkbox-label input[type="checkbox"] {
+    margin-right: 10px;
+    margin-top: 3px;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: #1a73e8;
+}
+
+.checkbox-label a {
+    color: #1a73e8;
+    text-decoration: none;
+}
+
+.checkbox-label a:hover {
+    text-decoration: underline;
+}
+
+/* Submit Button */
+.btn-signup {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, #1a73e8 0%, #1557b0 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 15px rgba(26, 115, 232, 0.3);
+}
+
+.btn-signup:hover {
+    background: linear-gradient(135deg, #1557b0 0%, #0d47a1 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(26, 115, 232, 0.4);
+}
+
+.btn-signup:active {
+    transform: translateY(0);
+}
+
+/* Login Link */
+.login-link {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 15px;
+    color: #666666;
+}
+
+.login-link a {
+    color: #1a73e8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* ========================================
+   Signup Info Panel - Right Side
+   ======================================== */
+
+.signup-info {
+    flex: 1;
+    min-width: 300px;
+    background: linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%);
+    color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.signup-info h2 {
+    font-size: 26px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 15px;
+}
+
+.signup-info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.signup-info ul li {
+    font-size: 17px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    line-height: 1.6;
+}
+
+.signup-info ul li:last-child {
+    border-bottom: none;
+}
+
+.contact-cta {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.contact-cta h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.contact-cta p {
+    font-size: 15px;
+    margin: 8px 0;
+    opacity: 0.9;
+}
+
+/* ========================================
+   Responsive Design
+   ======================================== */
+
+@media (max-width: 900px) {
+    .signup-container {
+        flex-direction: column;
+    }
+
+    .signup-box {
+        min-width: 100%;
+    }
+
+    .signup-info {
+        min-width: 100%;
+        order: -1; /* Info panel on top for mobile */
+    }
+}
+
+@media (max-width: 500px) {
+    .signup-box {
+        padding: 25px;
+    }
+
+    .signup-box h1 {
+        font-size: 26px;
+    }
+
+    .radio-group {
+        flex-direction: column;
+    }
+
+    .radio-label {
+        width: 100%;
+    }
+
+    .btn-signup {
+        font-size: 16px;
+        padding: 14px;
+    }
+}
+
+/* ========================================
+   Form Validation Styling (Optional)
+   ======================================== */
+
+/* Valid Input */
+.form-group input:valid:not(:placeholder-shown) {
+    border-color: #4caf50;
+}
+
+/* Invalid Input */
+.form-group input:invalid:not(:placeholder-shown) {
+    border-color: #f44336;
+}
+
+/* Error Message (if you add it) */
+.error-message {
+    color: #f44336;
+    font-size: 13px;
+    margin-top: 5px;
+    display: none;
+}
+
+.form-group input:invalid:not(:placeholder-shown) + .error-message {
+    display: block;
+}
+
+/* ========================================
+   Success Message Styling (Optional)
+   ======================================== */
+
+.success-message {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #4caf50;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* ========================================
+   Loading State for Button
+   ======================================== */
+
+.btn-signup.loading {
+    opacity: 0.7;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.btn-signup.loading::after {
+    content: " ⏳";
+}

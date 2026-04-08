@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - TechPro Institute</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="signup-style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>TechPro Institute</h1>
+        <h2>Empowering Tomorrow's Tech Leaders Today</h2>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="contact.html">Contact</a>
+        <a href="signup.html">Sign Up</a>
+    </nav>
+
+    <!-- Signup Section -->
+    <section class="signup-container">
+        <div class="signup-box">
+            <h1>Create Your Account</h1>
+            <p class="signup-subtitle">Join thousands of students learning tech skills</p>
+
+            <form class="signup-form" action="#" method="POST">
+                <!-- Full Name -->
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                </div>
+
+                <!-- Phone -->
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567" required>
+                </div>
+
+                <!-- Password -->
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Create a strong password" required minlength="8">
+                </div>
+
+                <!-- Confirm Password -->
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" name="confirm-password" placeholder="Re-enter your password" required>
+                </div>
+
+                <!-- Course Selection -->
+                <div class="form-group">
+                    <label for="course">Select Course</label>
+                    <select id="course" name="course" required>
+                        <option value="">-- Choose a Course --</option>
+                        <option value="web-development">Web Development</option>
+                        <option value="ui-ux">UI/UX Design</option>
+                        <option value="data-science">Data Science</option>
+                        <option value="cybersecurity">Cybersecurity</option>
+                        <option value="cloud-computing">Cloud Computing</option>
+                        <option value="mobile-app">Mobile App Development</option>
+                    </select>
+                </div>
+
+                <!-- Mode Selection -->
+                <div class="form-group">
+                    <label>Learning Mode</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="mode" value="online" checked>
+                            <span>Online</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="mode" value="offline">
+                            <span>Offline (In-Person)</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="mode" value="both">
+                            <span>Both</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Terms & Conditions -->
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="terms" required>
+                        <span>I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a></span>
+                    </label>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="form-group">
+                    <button type="submit" class="btn-signup">Create Account</button>
+                </div>
+
+                <!-- Already have account -->
+                <p class="login-link">
+                    Already have an account? <a href="login.html">Login here</a>
+                </p>
+            </form>
+        </div>
+
+        <!-- Side Info Panel -->
+        <div class="signup-info">
+            <h2>Why Choose TechPro?</h2>
+            <ul>
+                <li>✓ Industry-expert instructors</li>
+                <li>✓ Hands-on practical training</li>
+                <li>✓ Job placement assistance</li>
+                <li>✓ Flexible learning schedules</li>
+                <li>✓ Recognized certifications</li>
+                <li>✓ Lifetime course access</li>
+            </ul>
+            <div class="contact-cta">
+                <h3>Need Help?</h3>
+                <p>Email: admissions@techproinstitute.edu</p>
+                <p>Phone: +1 (555) 123-4567</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>Contact Email:</strong> info@techproinstitute.edu</p>
+        <p>&copy; 2026 TechPro Institute. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
